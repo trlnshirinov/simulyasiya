@@ -1,0 +1,547 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\areas\\admin\\views\\deparment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\areas\\admin\\views\\deparment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\areas\\admin\\controllers\\deparmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\areas\\admin\\controllers\\deparmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\areas\\admin\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\areas\\admin\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\areas\\admin\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\areas\\admin\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\viewmodel\\department\\departmentuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\viewmodel\\department\\departmentuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\viewmodel\\employee\\employeeuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\viewmodel\\employee\\employeeuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\services\\interfaces\\idepartmentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\services\\interfaces\\idepartmentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\viewmodel\\department\\departmentvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\viewmodel\\department\\departmentvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\services\\interfaces\\iemployeeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\services\\interfaces\\iemployeeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\viewmodel\\employee\\employeevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\viewmodel\\employee\\employeevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Migrations\\20260120183751_CreateTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:simulyasiyaaa33\\Migrations\\20260120183751_CreateTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\simulyasiyaaa33.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\simulyasiyaaa33.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|c:\\users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A3AAC11-4B4A-4FD4-A74A-C92BAC5B9FF5}|simulyasiyaaa33\\simulyasiyaaa33.csproj|solutionrelative:simulyasiyaaa33\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "simulyasiyaaa33\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:53:35.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Services\\DepartmentService.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "simulyasiyaaa33\\Services\\DepartmentService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:53:20.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Areas\\Admin\\Views\\Deparment\\Index.cshtml",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Areas\\Admin\\Views\\Deparment\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Areas\\Admin\\Views\\Deparment\\Index.cshtml",
+              "RelativeToolTip": "simulyasiyaaa33\\Areas\\Admin\\Views\\Deparment\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T19:20:52.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Areas\\Admin\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Areas\\Admin\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Areas\\Admin\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "simulyasiyaaa33\\Areas\\Admin\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T19:20:59.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "simulyasiyaaa33\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAABsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T18:24:02.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeparmentController.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Areas\\Admin\\Controllers\\DeparmentController.cs",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Areas\\Admin\\Controllers\\DeparmentController.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Areas\\Admin\\Controllers\\DeparmentController.cs",
+              "RelativeToolTip": "simulyasiyaaa33\\Areas\\Admin\\Controllers\\DeparmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T19:19:32.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Areas\\Admin\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Areas\\Admin\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Areas\\Admin\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "simulyasiyaaa33\\Areas\\Admin\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T19:19:45.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "simulyasiyaaa33\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAM4AAAAAAAAAAADgv9cAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T18:20:01.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DepartmentUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\ViewModel\\Department\\DepartmentUIVM.cs",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\ViewModel\\Department\\DepartmentUIVM.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\ViewModel\\Department\\DepartmentUIVM.cs",
+              "RelativeToolTip": "simulyasiyaaa33\\ViewModel\\Department\\DepartmentUIVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T19:32:34.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmployeeUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\ViewModel\\Employee\\EmployeeUIVM.cs",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\ViewModel\\Employee\\EmployeeUIVM.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\ViewModel\\Employee\\EmployeeUIVM.cs",
+              "RelativeToolTip": "simulyasiyaaa33\\ViewModel\\Employee\\EmployeeUIVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T19:23:13.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Program.cs",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Program.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Program.cs",
+              "RelativeToolTip": "simulyasiyaaa33\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:12:38.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "simulyasiyaaa33\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:23:51.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IDepartmentServices.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Services\\Interfaces\\IDepartmentServices.cs",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Services\\Interfaces\\IDepartmentServices.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Services\\Interfaces\\IDepartmentServices.cs",
+              "RelativeToolTip": "simulyasiyaaa33\\Services\\Interfaces\\IDepartmentServices.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:52:50.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DepartmentVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\ViewModel\\Department\\DepartmentVM.cs",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\ViewModel\\Department\\DepartmentVM.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\ViewModel\\Department\\DepartmentVM.cs",
+              "RelativeToolTip": "simulyasiyaaa33\\ViewModel\\Department\\DepartmentVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:47:30.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EmployeeVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\ViewModel\\Employee\\EmployeeVM.cs",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\ViewModel\\Employee\\EmployeeVM.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\ViewModel\\Employee\\EmployeeVM.cs",
+              "RelativeToolTip": "simulyasiyaaa33\\ViewModel\\Employee\\EmployeeVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:47:39.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IEmployeeServices.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Services\\Interfaces\\IEmployeeServices.cs",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Services\\Interfaces\\IEmployeeServices.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Services\\Interfaces\\IEmployeeServices.cs",
+              "RelativeToolTip": "simulyasiyaaa33\\Services\\Interfaces\\IEmployeeServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:53:07.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\appsettings.json",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\appsettings.json",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\appsettings.json",
+              "RelativeToolTip": "simulyasiyaaa33\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-20T18:42:46.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "simulyasiyaaa33\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:13:20.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "simulyasiyaaa33\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAAKMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T18:15:01.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\appsettings.Development.json",
+              "RelativeToolTip": "simulyasiyaaa33\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-20T18:35:12.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Models\\Department.cs",
+              "RelativeToolTip": "simulyasiyaaa33\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:26:53.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Models\\Employee.cs",
+              "RelativeToolTip": "simulyasiyaaa33\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:27:24.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "simulyasiyaaa33\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:13:37.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20260120183751_CreateTables.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Migrations\\20260120183751_CreateTables.cs",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Migrations\\20260120183751_CreateTables.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Migrations\\20260120183751_CreateTables.cs",
+              "RelativeToolTip": "simulyasiyaaa33\\Migrations\\20260120183751_CreateTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:37:51.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "simulyasiyaaa33\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAD0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T18:13:49.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "simulyasiyaaa33\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:26:29.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "simulyasiyaaa33\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T18:19:47.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "simulyasiyaaa33\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T18:19:36.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "simulyasiyaaa33\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-20T18:18:39.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "simulyasiyaaa33\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T18:17:48.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "simulyasiyaaa33",
+              "DocumentMoniker": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\simulyasiyaaa33.csproj",
+              "RelativeDocumentMoniker": "simulyasiyaaa33\\simulyasiyaaa33.csproj",
+              "ToolTip": "C:\\Users\\acern\\source\\repos\\simulyasiyaaa33\\simulyasiyaaa33\\simulyasiyaaa33.csproj",
+              "RelativeToolTip": "simulyasiyaaa33\\simulyasiyaaa33.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-20T18:13:24.444Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+﻿@using simulyasiyaaa33.ViewModel.Department
+@model IEnumerable<DepartmentUIVM>
+
+<table class="table">
+    <a class="btn btn-success">Create</a>
+    <thead>
+        <tr>
+            <th scope="col">Department Name</th>
+            <th scope="col">Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+
+            <tr>
+                <td>@item.Name</td>
+                <td>
+                    <a class="btn btn-warning">Update</a>
+                    <a class="btn btn-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
